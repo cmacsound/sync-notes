@@ -1,0 +1,6 @@
+# sync-notes core has no required dependencies (Python 3.9+ standard library only).
+#
+# Optional: local transcription for the --audio alignment path.
+#   pip install openai-whisper
+#
+# Or use faster-whisper and adapt syncnotes/transcribe.py.

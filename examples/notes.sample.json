@@ -1,0 +1,6 @@
+[
+  {"timecode": "00:00:45:12", "text": "Tighten the gap before the reveal", "source": "frameio", "tags": ["edit"]},
+  {"timecode": "00:01:23", "text": "Music drops here, bring it under a touch", "source": "email", "tags": ["music"]},
+  {"timecode": "00:02:10:06", "text": "This laugh is great, keep it in", "source": "slack", "tags": ["performance"]},
+  {"timecode": "00:03:40.500", "text": "Check pacing, feels a little slow", "source": "word", "tags": ["pacing"]}
+]
