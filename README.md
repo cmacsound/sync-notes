@@ -8,8 +8,7 @@ parses notes from any of those sources into one normalized list, optionally
 aligns them against a local transcription of the bounce, and emits timecode-synced
 markers you can drop straight into a DAW.
 
-The point: feedback becomes executable edit points instead of a document someone
-has to re-read.
+The point: feedback becomes executable edit points instead of document compares and re-reads.
 
 ## What it does
 
@@ -108,7 +107,7 @@ flow and the Pro Tools (PTSL) integration outline.
 ## Scope and disclaimer
 
 This is an independent, clean-room tool. It is not affiliated with, endorsed by, or
-derived from any employer or proprietary production system, and it does not
+derived from any proprietary production system, and it does not
 redistribute Avid Pro Tools SDK, REAPER, Frame.io, or Whisper code. Pro Tools is a
 trademark of Avid Technology. REAPER is a trademark of Cockos. Whisper is a
 trademark of OpenAI.
