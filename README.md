@@ -8,7 +8,7 @@ parses notes from any of those sources into one normalized list, optionally
 aligns them against a local transcription of the bounce, and emits timecode-synced
 markers you can drop straight into a DAW.
 
-The point: feedback becomes executable edit points instead of document compares and re-reads.
+The point: feedback becomes executable edit points instead of document compare-and-re-read cycles.
 
 ## What it does
 
